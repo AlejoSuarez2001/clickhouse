@@ -1,0 +1,15 @@
+<clickhouse>
+    <users>
+        <airbyte>
+            <password_sha256_hex>6ca13d52ca70c883e0f0bb101e425a89e8624de51db2d2392593af6a84118090</password_sha256_hex>
+            <networks>
+                <ip>::/0</ip>
+            </networks>
+            <profile>default</profile>
+            <quota>default</quota>
+            <databases>
+                <datawarehouse/>
+            </databases>
+        </airbyte>
+    </users>
+</clickhouse>

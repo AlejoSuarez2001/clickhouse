@@ -1,0 +1,212 @@
+{
+  "main": {
+    "id": "ab3e8daaec7b78ee",
+    "type": "split",
+    "children": [
+      {
+        "id": "0c7fcb4991305f1c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "79160dba40ea44c9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Conexión PostgreSQL como fuente.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Conexión PostgreSQL como fuente"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "50febc8c57f245cb",
+    "type": "split",
+    "children": [
+      {
+        "id": "17f1981523f4ad17",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3b3e22b038115ccd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "05df81a76aa1f63f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "0beb41fc96571870",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d53cecf2e8a6c712",
+    "type": "split",
+    "children": [
+      {
+        "id": "94055838840f8196",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "158dbba1c26c74b6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Conexión PostgreSQL como fuente.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Conexión PostgreSQL como fuente"
+            }
+          },
+          {
+            "id": "ccbff50d2c398f95",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Conexión PostgreSQL como fuente.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Conexión PostgreSQL como fuente"
+            }
+          },
+          {
+            "id": "76cbd930eefb55f1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "48671c03475c31a6",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "e4ece8068f2b60c7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Conexión PostgreSQL como fuente.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Conexión PostgreSQL como fuente"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "79160dba40ea44c9",
+  "lastOpenFiles": [
+    "Backup ClickHouse DW.md",
+    "README.md",
+    "Conexión ClickHouse como destino.md",
+    "Backup configuración Airbyte (Terraform).md",
+    "Instalación ClickHouse.md",
+    "Instalación Airbyte.md",
+    "Autenticación con Keycloak.md",
+    "Autenticacion de Airbyte con VPN.md",
+    "Conexión PostgreSQL como fuente.md",
+    "Arquitectura.md",
+    "Data Architecture.png",
+    "Backup ClickHouse DW.md.tmp.12309.5a6b5daa8a31",
+    "Wharehouse.md",
+    "README.md.tmp.12309.91825733b59a",
+    "README.md.tmp.12309.62950a77c655",
+    "README.md.tmp.12309.0143f9661fa6",
+    "Backup ClickHouse DW.md.tmp.12309.76a05bdf86e4",
+    "Backup configuración Airbyte (Terraform).md.tmp.12309.5ec7cb5746c4",
+    "Conexión ClickHouse como destino.md.tmp.12309.4efed370c9fe",
+    "Conexión ClickHouse como destino.md.tmp.12309.6e1fe30c866e",
+    "Instalación ClickHouse.md.tmp.12309.1f32edc2531b",
+    "Conexión ClickHouse como destino.md.tmp.12309.0cabd3cc1e46",
+    "Autenticación Traefik Auth.md"
+  ]
+}
